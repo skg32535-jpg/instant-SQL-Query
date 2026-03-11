@@ -1,0 +1,4 @@
+flask
+openai
+pytest
+# add other dependencies as needed for IBM Granite integration
